@@ -30,32 +30,6 @@ Calculators/
 └── README.md
 ```
 
-How to Run
-Java
-
-Open the Java folder:
-
-cd src/Java
-
-Compile the Java file:
-
-javac Calculator.java
-
-Run the program:
-
-java Calculator
-Swift
-
-Open the Swift folder:
-
-cd src/Swift
-
-Run the Swift file:
-
-swift Calculator.swift
-
-Note: File names may be different depending on the files in each folder.
-
 Why I Made This
 
 I made this project to practice programming basics, improve my understanding of arithmetic operations, and compare how different programming languages handle the same simple calculator idea.
